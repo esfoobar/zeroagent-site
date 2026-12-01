@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="author" content="MVPLean" />
+	<meta name="theme-color" content="#000000" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="/static/css/zeroagent.css" />
+
+	<!-- Favicon
+	============================================= -->
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+	<link rel="alternate icon" href="/favicon.ico" sizes="32x32" />
+	<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+	<link rel="manifest" href="/site.webmanifest" />
+
+	<!-- Document Title
+	============================================= -->
+	<title>What is an Agentic Development Environment (ADE)? | ZeroAgent</title>
+	<meta name="description" content="An Agentic Development Environment (ADE) is a workspace built around coding agents instead of an editor. How an ADE works, how it differs from an IDE, and how ZeroAgent, from MVPLean, is one." />
+	<link rel="canonical" href="https://zeroagenthq.com/ade" />
+	<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+	<meta property="og:type" content="article" />
+	<meta property="og:site_name" content="ZeroAgent" />
+	<meta property="og:title" content="What is an Agentic Development Environment (ADE)? | ZeroAgent" />
+	<meta property="og:description" content="An Agentic Development Environment (ADE) is a workspace built around coding agents instead of an editor. How an ADE works, how it differs from an IDE, and how ZeroAgent, from MVPLean, is one." />
+	<meta property="og:url" content="https://zeroagenthq.com/ade" />
+	<meta property="og:image" content="https://zeroagenthq.com/static/images/zeroagent/web/og-zeroagent-v3.jpg" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content="What is an Agentic Development Environment (ADE)? | ZeroAgent" />
+	<meta name="twitter:description" content="An Agentic Development Environment (ADE) is a workspace built around coding agents instead of an editor. How an ADE works, how it differs from an IDE, and how ZeroAgent, from MVPLean, is one." />
+	<meta name="twitter:image" content="https://zeroagenthq.com/static/images/zeroagent/web/og-zeroagent-v3.jpg" />
+	<script type="application/ld+json">
+	{
+	  "@context": "https://schema.org",
+	  "@graph": [
+	    {
+	      "@type": "WebPage",
+	      "@id": "https://zeroagenthq.com/ade#page",
+	      "url": "https://zeroagenthq.com/ade",
+	      "name": "What is an Agentic Development Environment (ADE)?",
+	      "description": "An Agentic Development Environment (ADE) is a workspace built around coding agents instead of an editor. How an ADE works, how it differs from an IDE, and how ZeroAgent, from MVPLean, is one.",
+	      "isPartOf": {
+	        "@id": "https://zeroagenthq.com/#website"
+	      },
+	      "about": {
+	        "@id": "https://zeroagenthq.com/#software"
+	      }
+	    },
+	    {
+	      "@type": "BreadcrumbList",
+	      "itemListElement": [
+	        {
+	          "@type": "ListItem",
+	          "position": 1,
+	          "name": "ZeroAgent",
+	          "item": "https://zeroagenthq.com/"
+	        },
+	        {
+	          "@type": "ListItem",
+	          "position": 2,
+	          "name": "What is an ADE?",
+	          "item": "https://zeroagenthq.com/ade"
+	        }
+	      ]
+	    }
+	  ]
+	}
+	</script>
+
+</head>
+
+<body>
+
+	<header class="za-nav">
+		<div class="za-container za-nav-inner">
+			<a href="/" class="za-brand" aria-label="ZeroAgent home">
+				<svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+					<rect x="3" y="6" width="18" height="15" rx="5" fill="#E8785C"/>
+					<circle cx="9" cy="13.5" r="1.7" fill="#000"/>
+					<circle cx="15" cy="13.5" r="1.7" fill="#000"/>
+					<rect x="11.1" y="2" width="1.8" height="4" rx="0.9" fill="#E8785C"/>
+				</svg>
+				<span>ZeroAgent</span>
+			</a>
+			<ul class="za-nav-links">
+				<li><a href="/download">Download</a></li>
+				<li><a href="https://mvplean.com/">mvplean.com</a></li>
+			</ul>
+			<a href="/download" class="za-btn za-btn--primary za-btn--small za-nav-cta">Download</a>
+		</div>
+	</header>
+
+	<main>
+
+		<div class="za-container za-page-head">
+			<h1>What is an Agentic Development Environment (ADE)?</h1>
+			<p>The category ZeroAgent belongs to.</p>
+		</div>
+
+		<div class="za-container">
+			<div class="za-prose">
+
+				<h2>The short answer</h2>
+				<p>An Agentic Development Environment (ADE) is a workspace built around coding agents
+					instead of around an editor. You describe the work, and agents plan it, write the code
+					on separate branches and report back, while you direct and review. The unit of work is
+					a task handed to an agent, not a file open in a window.</p>
+
+				<h2>How it differs from an IDE</h2>
+				<p>An IDE is where you write code, with assistance. In an ADE, agents write the code and
+					the environment manages them: it keeps each agent's changes separate, shows what every
+					agent is doing, and tells you when one needs a decision. You keep your editor for the
+					moments you want to read or change code yourself.</p>
+
+				<h2>What an ADE has to handle</h2>
+				<ul>
+					<li>Isolation: each coding agent works on its own git worktree and branch, so parallel
+						changes stay separate until they are ready to merge.</li>
+					<li>Visibility: you can see every running agent, its task, its model and what it costs.</li>
+					<li>Direction: work is described once and broken into tickets, instead of you keeping
+						the queue of agents full by hand.</li>
+					<li>Landing: work ends as a pull request you review, not as a diff left on disk.</li>
+				</ul>
+
+				<h2>ZeroAgent as an ADE</h2>
+				<p>ZeroAgent is an ADE from MVPLean. Zero Agent, your AI VP of Engineering, is the agent
+					you talk to. It writes the tickets, dispatches worker agents that each get their own git
+					worktree, picks the enabled model that earns its price for each task, and tells you when
+					the work is done. It runs on Claude, Codex or Gemini with your own account, and workers
+					can also use open models through OpenRouter. The app is free for local work on your own
+					computer, for Mac, Linux (beta) and Windows (beta).</p>
+
+				<h2>Not to be confused with</h2>
+				<p>ZeroAgent is not Agent Zero (agent-zero.ai) and is not related to Zero-Agent.ai. It is
+					a separate product made by MVPLean, at zeroagenthq.com.</p>
+
+				<div class="za-prose-links">
+					<p><a href="/download">Download ZeroAgent</a> &middot; <a href="/support">Support</a> &middot;
+						<a href="/">&larr; Back to ZeroAgent</a></p>
+				</div>
+
+			</div>
+		</div>
+
+	</main>
+
+	<footer class="za-footer za-footer--simple">
+		<div class="za-container">
+			<div class="za-footer-copy">Copyrights &copy; 2026 All Rights Reserved by MVPLean.</div>
+		</div>
+	</footer>
+
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-9J7FZ4N6Z0"></script>
+	<script src="/static/js/zeroagent-ga.js"></script>
+
+</body>
+</html>

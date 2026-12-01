@@ -3,19 +3,25 @@
 
   <url>
     <loc>https://zeroagenthq.com/</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
   </url>
 
   <url>
+    <loc>https://zeroagenthq.com/ade</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
     <loc>https://zeroagenthq.com/download</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://zeroagenthq.com/support</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.3</priority>
   </url>
 
