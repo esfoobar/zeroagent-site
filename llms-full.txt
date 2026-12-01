@@ -1,0 +1,108 @@
+# ZeroAgent: full product reference
+
+> ZeroAgent is an Agentic Development Environment (ADE) from MVPLean, Inc. Site: https://zeroagenthq.com/. Contact: hello@zeroagenthq.com. A shorter summary is at https://zeroagenthq.com/llms.txt.
+
+## Disambiguation
+
+ZeroAgent (zeroagenthq.com, also written "ZeroAgent ADE" or "ZeroAgent HQ") is a separate product made by MVPLean, Inc. It is not Agent Zero (agent-zero.ai, github.com/agent0ai/agent-zero) and is not related to Zero-Agent.ai. "Zero Agent" (two words) is also the name of the main agent inside the ZeroAgent app, the one you talk to.
+
+## What it is
+
+ZeroAgent is a free, local desktop app for running a team of coding agents. Zero Agent, your AI VP of Engineering, is the main agent. You describe the work once; it writes the tickets, spawns workers, picks the model that earns its price, and tells you when it is done. You review the result, not the process.
+
+An Agentic Development Environment (ADE) is a workspace built around coding agents instead of around an editor: you describe the work, and agents plan it, write the code on separate branches and report back, while you direct and review. ZeroAgent is an ADE. More at https://zeroagenthq.com/ade.
+
+Zero Agent runs on Claude, Codex or Gemini with your own account, so you need only one of them. Workers can be any model you have switched on, across Claude, Codex, Gemini and open models through OpenRouter. ZeroAgent adds no markup to your model calls.
+
+## What it is not
+
+- Not an IDE. Keep your editor.
+- Not a terminal with more panes in it.
+- Not five agents you have to babysit yourself.
+- Not a kanban board.
+- Not cloud compute. Workers run on your computer and use your model providers.
+- Not Agent Zero (agent-zero.ai) and not Zero-Agent.ai.
+
+## Features
+
+- Workbenches: a tab per stream of work. Each holds one conversation with Zero Agent and everything it deploys: workers, tasks, watches, reports and pages. Every workbench draws from the same worker roster. Closing a tab archives it.
+- Control: the first tab. Its Zero Agent sees every workbench at once and shows a triage overview (needs you, stuck, working, idle). It routes code work to a workbench instead of doing it in place.
+- Canvas: workers are creatures on a 2D canvas. Colour and motion show status; hover shows the task, model and command; a click opens the transcript, and you can message a running worker.
+- Parallel workers, one git worktree each: every coding worker gets its own worktree and branch. Its work lands as a pull request under your conventions before the worktree retires. The default cap is eight worktrees at a time; it can be raised in settings.
+- Model selection that learns: Zero Agent keeps a score for each model, updated from verdicts and ratings on finished work. Newly enabled models are tried until they have a score. Quality is compared against published input and output prices per million tokens, even for models on a subscription. Automatic routing keeps frontier models off routine coding.
+- Per worker cost tracking: token usage and cost where the agent reports them. Estimates are marked and missing usage stays unknown. Your provider account shows the actual bill.
+- Local memory: a self-cleaning memory that persists across sessions.
+- Context tracking with a handoff: when Zero Agent's context fills up it writes a handoff note and starts a fresh conversation with the worker roster intact.
+- Notifications only when you must decide: a macOS notification when Zero Agent needs your attention. Routine worker completions go back to Zero Agent.
+- Read only workers for questions and surveys, artifacts (pages, charts, small apps a worker built, opened inside the app), a task list grouped by what it serves, and a fuzzy finder across every repository in your projects folder.
+- Phone companion (Premium): a native iOS app pairs with your Mac by QR code. It watches and steers workers: see what needs you, open a transcript, answer a question, send a message, receive push notifications. The work still runs on your Mac.
+
+## Choose your main agent
+
+Available from ZeroAgent 0.22.0. Choose on first launch; change it any time in Settings.
+
+- Claude: needs Claude Code installed and signed in to your own Claude account.
+- Codex: signed in with your ChatGPT account, or with your own OpenAI API key.
+- Gemini: needs the Gemini CLI and your own Gemini API key. Signing in with a personal Google account no longer works. With Gemini, ZeroAgent cannot see how full the conversation is, so it starts a fresh session after a set number of turns or hours.
+- Open models through OpenRouter (your own OpenRouter key) are workers only.
+
+## Platforms
+
+- macOS 14 or later, Apple Silicon and Intel. Notarized. Also installable with Homebrew (see https://zeroagenthq.com/download for the commands).
+- Linux (beta): Ubuntu 24.04 or newer, 64-bit (x64). Other Linux architectures are not available yet.
+- Windows (beta): Windows 11, 64-bit. Requires Node.js. The beta is unsigned, so Windows SmartScreen shows an "unrecognized app" warning. It installs for your user only and updates itself.
+- Zero Agent needs any one of Claude Code, Codex or Gemini set up on your computer. The iOS companion app is for iPhone.
+
+## Pricing
+
+- The local app is free and needs no ZeroAgent account. You need your own model provider accounts or keys, and their charges and usage limits apply.
+- Premium is a monthly subscription that adds remote monitoring and the phone companion. The current price is shown on https://zeroagenthq.com/; this file does not state an amount.
+- Cloud workspaces are planned as Platinum. They are not available today.
+
+## FAQ
+
+### What is an Agentic Development Environment (ADE)?
+
+An Agentic Development Environment (ADE) is a workspace built around coding agents instead of around an editor: you describe the work, and agents plan it, write the code on separate branches and report back, while you direct and review. ZeroAgent is an ADE. Zero Agent, your AI VP of Engineering, writes the tickets, dispatches worker agents that each get their own git worktree, picks a model for each task, and has workers open pull requests for you to review. It is not an IDE, so you keep your editor.
+
+### Is ZeroAgent the same as Agent Zero?
+
+No. ZeroAgent is a separate product made by MVPLean, at zeroagenthq.com. It is not related to Agent Zero (agent-zero.ai) or to Zero-Agent.ai.
+
+### How many coding agents can I run at once?
+
+As many as your computer and your model account can support. The default cap is eight worktrees at a time so a workspace doesn't fill the disk unnoticed; raise it in settings, and a dispatch past the cap is refused with a note on what to reclaim first.
+
+### Do I need a Claude account?
+
+No. Zero Agent, the main agent you talk to, runs on Claude, Codex or Gemini, so you need only one of them. Claude needs Claude Code signed in; Codex needs a ChatGPT sign-in or an OpenAI key; Gemini needs the Gemini CLI and a Gemini API key. You choose on first launch and can change it in Settings.
+
+### Which models can ZeroAgent use?
+
+Claude, Codex, Gemini and open models through OpenRouter. Enable the models you want in Settings, and the app selects from them per task. The main agent you talk to, Zero Agent, runs on Claude, Codex or Gemini, whichever you choose.
+
+### Do I need an account or a subscription?
+
+The local app is free and needs no ZeroAgent account. You need your own model provider accounts or keys, and their charges and usage limits apply. Remote monitoring and the phone companion are Premium, a monthly subscription; cloud workspaces are planned as Platinum.
+
+### How is this different from running git worktree by hand?
+
+git worktree gives you the isolation. ZeroAgent is what decides when to cut one, keeps it separate from every other worker's, retires it safely once the work has landed, and sweeps up whatever a previous session left behind, automatically, across your whole projects folder rather than one repo at a time.
+
+### Does my code leave my computer?
+
+Your files, memory and settings live on your computer. Agents send prompts, code and related context to your chosen model providers. If you enable remote access, the relay also carries worker state, transcripts and messages between your computer and phone.
+
+### Is ZeroAgent open source?
+
+Not today. The app itself is closed source. That could change later, but there's no timeline for it yet.
+
+## Links
+
+- Homepage: https://zeroagenthq.com/
+- Download: https://zeroagenthq.com/download
+- What is an ADE: https://zeroagenthq.com/ade
+- Support: https://zeroagenthq.com/support
+- Terms: https://zeroagenthq.com/terms
+- Privacy: https://zeroagenthq.com/privacy
+- Company: https://mvplean.com/

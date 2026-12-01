@@ -20,16 +20,17 @@
 
 	<!-- Document Title
 	============================================= -->
-	<title>ZeroAgent: Your AI VP of Engineering</title>
-	<meta name="description" content="Work with Zero Agent, your AI VP of Engineering, running on Claude, Codex or Gemini with your own account. It coordinates worker agents and learns which enabled models deliver quality for less. Free for Mac, Linux and Windows." />
+	<title>ZeroAgent: Agentic Development Environment (ADE) and AI VP of Engineering</title>
+	<meta name="description" content="ZeroAgent is an Agentic Development Environment (ADE) from MVPLean: Zero Agent, your AI VP of Engineering, coordinates worker agents running Claude Code, Codex, Gemini and OpenRouter models, each in its own git worktree. Free for Mac, Linux and Windows." />
 	<link rel="canonical" href="https://zeroagenthq.com/" />
+	<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 
 	<!-- Open Graph / Twitter
 	============================================= -->
 	<meta property="og:type" content="website" />
 	<meta property="og:site_name" content="ZeroAgent" />
-	<meta property="og:title" content="ZeroAgent: Your AI VP of Engineering" />
-	<meta property="og:description" content="Work with Zero Agent, your AI VP of Engineering, running on Claude, Codex or Gemini with your own account. It coordinates worker agents and learns which enabled models deliver quality for less. Free for Mac, Linux and Windows." />
+	<meta property="og:title" content="ZeroAgent: Agentic Development Environment (ADE) and AI VP of Engineering" />
+	<meta property="og:description" content="ZeroAgent is an Agentic Development Environment (ADE) from MVPLean: Zero Agent, your AI VP of Engineering, coordinates worker agents running Claude Code, Codex, Gemini and OpenRouter models, each in its own git worktree. Free for Mac, Linux and Windows." />
 	<meta property="og:url" content="https://zeroagenthq.com/" />
 	<meta property="og:image" content="https://zeroagenthq.com/static/images/zeroagent/web/og-zeroagent-v3.jpg" />
 	<meta property="og:image:width" content="1200" />
@@ -38,118 +39,177 @@
 	<meta property="og:locale" content="en_US" />
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta name="twitter:site" content="@mvplean" />
-	<meta name="twitter:title" content="ZeroAgent: Your AI VP of Engineering" />
-	<meta name="twitter:description" content="Work with Zero Agent, your AI VP of Engineering, running on Claude, Codex or Gemini with your own account. It coordinates worker agents and learns which enabled models deliver quality for less. Free for Mac, Linux and Windows." />
+	<meta name="twitter:title" content="ZeroAgent: Agentic Development Environment (ADE) and AI VP of Engineering" />
+	<meta name="twitter:description" content="ZeroAgent is an Agentic Development Environment (ADE) from MVPLean: Zero Agent, your AI VP of Engineering, coordinates worker agents running Claude Code, Codex, Gemini and OpenRouter models, each in its own git worktree. Free for Mac, Linux and Windows." />
 	<meta name="twitter:image" content="https://zeroagenthq.com/static/images/zeroagent/web/og-zeroagent-v3.jpg" />
 	<meta name="twitter:image:alt" content="Five glowing ZeroAgent worker bots on a dark canvas, surrounded by colored task tags." />
 
 	<!-- Structured data
 	============================================= -->
 	<script type="application/ld+json">
-	{
-		"@context": "https://schema.org",
-		"@type": "SoftwareApplication",
-		"name": "ZeroAgent",
-		"applicationCategory": "DeveloperApplication",
-		"operatingSystem": "macOS 14 or later, Ubuntu 24.04 or newer (Linux beta), Windows 11 64-bit (beta)",
-		"description": "Work with Zero Agent, your AI VP of Engineering, running on Claude, Codex or Gemini with your own account. It coordinates worker agents and learns which enabled models deliver quality for less. Free for Mac, Linux and Windows.",
-		"url": "https://zeroagenthq.com/",
-		"downloadUrl": "https://zeroagenthq.com/download",
-		"image": "https://zeroagenthq.com/static/images/zeroagent/web/og-zeroagent-v3.jpg",
-		"screenshot": [
-			"https://zeroagenthq.com/static/images/zeroagent/web/workbench-offline-sync-2x.png",
-			"https://zeroagenthq.com/static/images/zeroagent/web/control-triage-2x.png",
-			"https://zeroagenthq.com/static/images/zeroagent/web/2-hover-2x.png",
-			"https://zeroagenthq.com/static/images/zeroagent/web/7-artifact-window-2x.png",
-			"https://zeroagenthq.com/static/images/zeroagent/web/8-file-explorer-2x.png",
-			"https://zeroagenthq.com/static/images/zeroagent/web/9-cmd-k-2x.png"
-		],
-		"offers": {
-			"@type": "Offer",
-			"price": "0",
-			"priceCurrency": "USD",
-			"availability": "https://schema.org/InStock"
-		},
-		"publisher": {
-			"@type": "Organization",
-			"name": "MVPLean",
-			"url": "https://mvplean.com"
+		{
+		  "@context": "https://schema.org",
+		  "@graph": [
+		    {
+		      "@type": "Organization",
+		      "@id": "https://mvplean.com/#organization",
+		      "name": "MVPLean, Inc.",
+		      "alternateName": "MVPLean",
+		      "url": "https://mvplean.com/",
+		      "email": "hello@zeroagenthq.com"
+		    },
+		    {
+		      "@type": "WebSite",
+		      "@id": "https://zeroagenthq.com/#website",
+		      "url": "https://zeroagenthq.com/",
+		      "name": "ZeroAgent",
+		      "alternateName": [
+		        "ZeroAgent ADE",
+		        "ZeroAgent HQ"
+		      ],
+		      "inLanguage": "en-US",
+		      "publisher": {
+		        "@id": "https://mvplean.com/#organization"
+		      }
+		    },
+		    {
+		      "@type": "SoftwareApplication",
+		      "@id": "https://zeroagenthq.com/#software",
+		      "name": "ZeroAgent",
+		      "alternateName": "ZeroAgent ADE",
+		      "applicationCategory": "DeveloperApplication",
+		      "applicationSubCategory": "Agentic Development Environment (ADE)",
+		      "operatingSystem": "macOS 14 or later, Ubuntu 24.04 or newer (Linux beta), Windows 11 64-bit (beta)",
+		      "description": "ZeroAgent is an Agentic Development Environment (ADE) from MVPLean. Zero Agent, your AI VP of Engineering, runs on Claude, Codex or Gemini with your own account, writes the tickets, dispatches worker agents that each get their own git worktree, and picks the enabled model that earns its price for each task. Free for Mac, Linux and Windows.",
+		      "disambiguatingDescription": "ZeroAgent (zeroagenthq.com) is a desktop app made by MVPLean, Inc. It is not Agent Zero (agent-zero.ai) and is not related to Zero-Agent.ai.",
+		      "url": "https://zeroagenthq.com/",
+		      "downloadUrl": "https://zeroagenthq.com/download",
+		      "image": "https://zeroagenthq.com/static/images/zeroagent/web/og-zeroagent-v3.jpg",
+		      "screenshot": [
+		        "https://zeroagenthq.com/static/images/zeroagent/web/workbench-offline-sync-2x.png",
+		        "https://zeroagenthq.com/static/images/zeroagent/web/control-triage-2x.png",
+		        "https://zeroagenthq.com/static/images/zeroagent/web/2-hover-2x.png",
+		        "https://zeroagenthq.com/static/images/zeroagent/web/7-artifact-window-2x.png",
+		        "https://zeroagenthq.com/static/images/zeroagent/web/8-file-explorer-2x.png",
+		        "https://zeroagenthq.com/static/images/zeroagent/web/9-cmd-k-2x.png"
+		      ],
+		      "featureList": [
+		        "Zero Agent, an AI VP of Engineering that turns a request into tickets and dispatches workers",
+		        "Workers on Claude Code, Codex, Gemini and open models through OpenRouter",
+		        "One git worktree and branch per coding worker, landing as a pull request",
+		        "Model selection that learns from verdicts and ratings on finished work",
+		        "Workbenches, one per stream of work, and a Control tab that sees every workbench",
+		        "A 2D canvas that shows every worker at a glance",
+		        "Per worker token and cost tracking where the agent reports it",
+		        "Local memory that persists between sessions",
+		        "Premium: remote monitoring and a native iOS phone companion"
+		      ],
+		      "offers": {
+		        "@type": "Offer",
+		        "price": "0",
+		        "priceCurrency": "USD",
+		        "availability": "https://schema.org/InStock",
+		        "description": "The local app is free and needs no ZeroAgent account. Remote monitoring and the phone companion are Premium, a monthly subscription."
+		      },
+		      "author": {
+		        "@id": "https://mvplean.com/#organization"
+		      },
+		      "publisher": {
+		        "@id": "https://mvplean.com/#organization"
+		      }
+		    },
+		    {
+		      "@type": "BreadcrumbList",
+		      "itemListElement": [
+		        {
+		          "@type": "ListItem",
+		          "position": 1,
+		          "name": "ZeroAgent",
+		          "item": "https://zeroagenthq.com/"
+		        }
+		      ]
+		    },
+		    {
+		      "@type": "FAQPage",
+		      "@id": "https://zeroagenthq.com/#faq",
+		      "mainEntity": [
+		        {
+		          "@type": "Question",
+		          "name": "What is an Agentic Development Environment (ADE)?",
+		          "acceptedAnswer": {
+		            "@type": "Answer",
+		            "text": "An Agentic Development Environment (ADE) is a workspace built around coding agents instead of around an editor: you describe the work, and agents plan it, write the code on separate branches and report back, while you direct and review. ZeroAgent is an ADE. Zero Agent, your AI VP of Engineering, writes the tickets, dispatches worker agents that each get their own git worktree, picks a model for each task, and has workers open pull requests for you to review. It is not an IDE, so you keep your editor."
+		          }
+		        },
+		        {
+		          "@type": "Question",
+		          "name": "Is ZeroAgent the same as Agent Zero?",
+		          "acceptedAnswer": {
+		            "@type": "Answer",
+		            "text": "No. ZeroAgent is a separate product made by MVPLean, at zeroagenthq.com. It is not related to Agent Zero (agent-zero.ai) or to Zero-Agent.ai."
+		          }
+		        },
+		        {
+		          "@type": "Question",
+		          "name": "How many coding agents can I run at once?",
+		          "acceptedAnswer": {
+		            "@type": "Answer",
+		            "text": "As many as your computer and your model account can support. The default cap is eight worktrees at a time so a workspace doesn't fill the disk unnoticed; raise it in settings, and a dispatch past the cap is refused with a note on what to reclaim first."
+		          }
+		        },
+		        {
+		          "@type": "Question",
+		          "name": "Do I need a Claude account?",
+		          "acceptedAnswer": {
+		            "@type": "Answer",
+		            "text": "No. Zero Agent, the main agent you talk to, runs on Claude, Codex or Gemini, so you need only one of them. Claude needs Claude Code signed in; Codex needs a ChatGPT sign-in or an OpenAI key; Gemini needs the Gemini CLI and a Gemini API key. You choose on first launch and can change it in Settings. With Gemini, ZeroAgent cannot see how full the conversation is, so it starts a fresh session after a set number of turns or hours instead."
+		          }
+		        },
+		        {
+		          "@type": "Question",
+		          "name": "Which models can ZeroAgent use?",
+		          "acceptedAnswer": {
+		            "@type": "Answer",
+		            "text": "Claude, Codex, Gemini and open models through OpenRouter. Enable the models you want in Settings, and the app selects from them per task. The main agent you talk to, Zero Agent, runs on Claude, Codex or Gemini, whichever you choose."
+		          }
+		        },
+		        {
+		          "@type": "Question",
+		          "name": "Do I need an account or a subscription?",
+		          "acceptedAnswer": {
+		            "@type": "Answer",
+		            "text": "The local app is free and needs no ZeroAgent account. You need your own model provider accounts or keys, and their charges and usage limits apply. Remote monitoring and the phone companion are Premium, a monthly subscription; cloud workspaces are planned as Platinum."
+		          }
+		        },
+		        {
+		          "@type": "Question",
+		          "name": "How is this different from running git worktree by hand?",
+		          "acceptedAnswer": {
+		            "@type": "Answer",
+		            "text": "git worktree gives you the isolation. ZeroAgent is what decides when to cut one, keeps it separate from every other worker's, retires it safely once the work has landed, and sweeps up whatever a previous session left behind, automatically, across your whole projects folder rather than one repo at a time."
+		          }
+		        },
+		        {
+		          "@type": "Question",
+		          "name": "Does my code leave my computer?",
+		          "acceptedAnswer": {
+		            "@type": "Answer",
+		            "text": "Your files, memory and settings live on your computer. Agents send prompts, code and related context to your chosen model providers. If you enable remote access, the relay also carries worker state, transcripts and messages between your computer and phone."
+		          }
+		        },
+		        {
+		          "@type": "Question",
+		          "name": "Is ZeroAgent open source?",
+		          "acceptedAnswer": {
+		            "@type": "Answer",
+		            "text": "Not today. The app itself is closed source. That could change later, but there's no timeline for it yet."
+		          }
+		        }
+		      ]
+		    }
+		  ]
 		}
-	}
-	</script>
-	<script type="application/ld+json">
-	{
-		"@context": "https://schema.org",
-		"@type": "BreadcrumbList",
-		"itemListElement": [
-			{ "@type": "ListItem", "position": 1, "name": "ZeroAgent", "item": "https://zeroagenthq.com/" }
-		]
-	}
-	</script>
-	<script type="application/ld+json">
-	{
-		"@context": "https://schema.org",
-		"@type": "FAQPage",
-		"mainEntity": [
-			{
-				"@type": "Question",
-				"name": "How many coding agents can I run at once?",
-				"acceptedAnswer": {
-					"@type": "Answer",
-					"text": "As many as your computer and your model account can support. The default cap is eight worktrees at a time so a workspace doesn't fill the disk unnoticed; raise it in settings, and a dispatch past the cap is refused with a note on what to reclaim first."
-				}
-			},
-			{
-				"@type": "Question",
-				"name": "Which models can ZeroAgent use?",
-				"acceptedAnswer": {
-					"@type": "Answer",
-					"text": "Claude, Codex, Gemini and open models through OpenRouter. Enable the models you want in Settings, and the app selects from them per task. The main agent you talk to, Zero Agent, runs on Claude, Codex or Gemini, whichever you choose."
-				}
-			},
-			{
-				"@type": "Question",
-				"name": "Do I need a Claude account?",
-				"acceptedAnswer": {
-					"@type": "Answer",
-					"text": "No. Zero Agent, the main agent you talk to, runs on Claude, Codex or Gemini, so you need only one of them. Claude needs Claude Code signed in; Codex needs a ChatGPT sign-in or an OpenAI key; Gemini needs the Gemini CLI and a Gemini API key. You choose on first launch and can change it in Settings. With Gemini, ZeroAgent cannot see how full the conversation is, so it starts a fresh session after a set number of turns or hours instead."
-				}
-			},
-			{
-				"@type": "Question",
-				"name": "Do I need an account or a subscription?",
-				"acceptedAnswer": {
-					"@type": "Answer",
-					"text": "The local app is free and needs no ZeroAgent account. You need your own model provider accounts or keys, and their charges and usage limits apply. Remote monitoring and the phone companion are Premium, a monthly subscription; cloud workspaces are planned as Platinum."
-				}
-			},
-			{
-				"@type": "Question",
-				"name": "How is this different from running git worktree by hand?",
-				"acceptedAnswer": {
-					"@type": "Answer",
-					"text": "git worktree gives you the isolation. ZeroAgent is what decides when to cut one, keeps it separate from every other worker's, retires it safely once the work has landed, and sweeps up whatever a previous session left behind, automatically, across your whole projects folder rather than one repo at a time."
-				}
-			},
-			{
-				"@type": "Question",
-				"name": "Does my code leave my computer?",
-				"acceptedAnswer": {
-					"@type": "Answer",
-					"text": "Your files, memory and settings live on your computer. Agents send prompts, code and related context to your chosen model providers. If you enable remote access, the relay also carries worker state, transcripts and messages between your computer and phone."
-				}
-			},
-			{
-				"@type": "Question",
-				"name": "Is ZeroAgent open source?",
-				"acceptedAnswer": {
-					"@type": "Answer",
-					"text": "Not today. The app itself is closed source. That could change later, but there's no timeline for it yet."
-				}
-			}
-		]
-	}
-	</script>
+		</script>
 
 </head>
 
@@ -186,7 +246,7 @@
 			<div class="za-container">
 
 				<div class="za-hero-pill">
-					<span class="za-pill"><span class="za-dot"></span>Free local app &middot; Claude, Codex or Gemini</span>
+					<span class="za-pill"><span class="za-dot"></span>Agentic Development Environment (ADE) &middot; Free local app</span>
 				</div>
 
 				<h1>One agent to direct. More done each day.</h1>
@@ -627,6 +687,11 @@
 					<h2>What ZeroAgent is not</h2>
 				</div>
 
+				<p class="za-lead">What ZeroAgent is: an Agentic Development Environment (ADE) from MVPLean,
+					where Zero Agent, your AI VP of Engineering, turns a request into tickets and dispatches
+					worker agents that each build in their own git worktree.
+					<a href="/ade">What is an ADE?</a></p>
+
 				<ul class="za-not-list">
 					<li>Not an IDE. Keep your editor.</li>
 					<li>Not a terminal with more panes in it.</li>
@@ -677,6 +742,16 @@
 				</div>
 
 				<div class="za-faq">
+
+						<details>
+							<summary>What is an Agentic Development Environment (ADE)?</summary>
+							<div><p>An Agentic Development Environment (ADE) is a workspace built around coding agents instead of around an editor: you describe the work, and agents plan it, write the code on separate branches and report back, while you direct and review. ZeroAgent is an ADE. Zero Agent, your AI VP of Engineering, writes the tickets, dispatches worker agents that each get their own git worktree, picks a model for each task, and has workers open pull requests for you to review. It is not an IDE, so you keep your editor.</p></div>
+						</details>
+
+						<details>
+							<summary>Is ZeroAgent the same as Agent Zero?</summary>
+							<div><p>No. ZeroAgent is a separate product made by MVPLean, at zeroagenthq.com. It is not related to Agent Zero (agent-zero.ai) or to Zero-Agent.ai.</p></div>
+						</details>
 
 					<details>
 						<summary>How many coding agents can I run at once?</summary>
@@ -744,7 +819,8 @@
 				</div>
 				<ul>
 					<li><a href="/download">Download</a></li>
-					<li><a href="/terms">Terms</a></li>
+					<li><a href="/ade">What is an ADE?</a></li>
+						<li><a href="/terms">Terms</a></li>
 					<li><a href="/privacy">Privacy</a></li>
 				</ul>
 				<div>

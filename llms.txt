@@ -1,0 +1,20 @@
+# ZeroAgent
+
+> ZeroAgent is an Agentic Development Environment (ADE) from MVPLean, Inc.: a free, local desktop app where Zero Agent, your AI VP of Engineering, turns a request into tickets and dispatches worker agents, each in its own git worktree. It runs on Claude Code, Codex or Gemini with your own account, and workers can also use open models through OpenRouter. Available for macOS, Linux (beta) and Windows (beta).
+
+Disambiguation: ZeroAgent (zeroagenthq.com, also called "ZeroAgent ADE" or "ZeroAgent HQ") is not Agent Zero (agent-zero.ai, github.com/agent0ai/agent-zero) and is not related to Zero-Agent.ai.
+
+## Key links
+
+- [Homepage](https://zeroagenthq.com/): what ZeroAgent is, features, requirements and FAQ.
+- [What is an Agentic Development Environment?](https://zeroagenthq.com/ade): the category ZeroAgent belongs to.
+- [Download](https://zeroagenthq.com/download): macOS (Apple Silicon and Intel), Linux beta (Ubuntu 24.04 x64) and Windows 11 beta.
+- [Support](https://zeroagenthq.com/support): contact and phone pairing.
+- [Terms](https://zeroagenthq.com/terms)
+- [Privacy](https://zeroagenthq.com/privacy)
+
+## Optional
+
+- [Full product reference](https://zeroagenthq.com/llms-full.txt): what ZeroAgent is and is not, features, platforms, pricing and FAQ in one file.
+- [MVPLean](https://mvplean.com/): the company that makes ZeroAgent.
+- Contact: hello@zeroagenthq.com
