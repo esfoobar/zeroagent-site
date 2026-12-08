@@ -1,6 +1,6 @@
 # ZeroAgent
 
-> ZeroAgent is an Agentic Development Environment (ADE) from MVPLean, Inc.: a free, local desktop app where Zero Agent, your AI VP of Engineering, turns a request into tickets and dispatches worker agents, each in its own git worktree. It runs on Claude Code, Codex or Gemini with your own account, and workers can also use open models through OpenRouter. Available for macOS, Linux (beta) and Windows (beta).
+> ZeroAgent is an Agentic Development Environment (ADE) from MVPLean, Inc.: a free, local desktop app where Zero Agent, your AI VP of Engineering, turns a request into tickets and dispatches worker agents, each in its own git worktree. It runs on Claude Code, Codex or Gemini with your own account, and workers can also use open models through OpenRouter, or Gemini and Claude models through your own Google Vertex AI or Amazon Bedrock account. Available for macOS, Linux (beta) and Windows (beta).
 
 Disambiguation: ZeroAgent (zeroagenthq.com, also called "ZeroAgent ADE" or "ZeroAgent HQ") is not Agent Zero (agent-zero.ai, github.com/agent0ai/agent-zero) and is not related to Zero-Agent.ai.
 
