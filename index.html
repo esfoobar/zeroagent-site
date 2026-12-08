@@ -21,7 +21,7 @@
 	<!-- Document Title
 	============================================= -->
 	<title>ZeroAgent: Agentic Development Environment (ADE) and AI VP of Engineering</title>
-	<meta name="description" content="ZeroAgent is an Agentic Development Environment (ADE) from MVPLean: Zero Agent, your AI VP of Engineering, coordinates worker agents running Claude Code, Codex, Gemini and OpenRouter models, each in its own git worktree. Free for Mac, Linux and Windows." />
+	<meta name="description" content="ZeroAgent is an Agentic Development Environment (ADE) from MVPLean: Zero Agent, your AI VP of Engineering, coordinates worker agents running Claude Code, Codex, Gemini, OpenRouter and your own Vertex AI or Amazon Bedrock access, each in its own git worktree. Free for Mac, Linux and Windows." />
 	<link rel="canonical" href="https://zeroagenthq.com/" />
 	<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 
@@ -30,7 +30,7 @@
 	<meta property="og:type" content="website" />
 	<meta property="og:site_name" content="ZeroAgent" />
 	<meta property="og:title" content="ZeroAgent: Agentic Development Environment (ADE) and AI VP of Engineering" />
-	<meta property="og:description" content="ZeroAgent is an Agentic Development Environment (ADE) from MVPLean: Zero Agent, your AI VP of Engineering, coordinates worker agents running Claude Code, Codex, Gemini and OpenRouter models, each in its own git worktree. Free for Mac, Linux and Windows." />
+	<meta property="og:description" content="ZeroAgent is an Agentic Development Environment (ADE) from MVPLean: Zero Agent, your AI VP of Engineering, coordinates worker agents running Claude Code, Codex, Gemini, OpenRouter and your own Vertex AI or Amazon Bedrock access, each in its own git worktree. Free for Mac, Linux and Windows." />
 	<meta property="og:url" content="https://zeroagenthq.com/" />
 	<meta property="og:image" content="https://zeroagenthq.com/static/images/zeroagent/web/og-zeroagent-v3.jpg" />
 	<meta property="og:image:width" content="1200" />
@@ -40,7 +40,7 @@
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta name="twitter:site" content="@mvplean" />
 	<meta name="twitter:title" content="ZeroAgent: Agentic Development Environment (ADE) and AI VP of Engineering" />
-	<meta name="twitter:description" content="ZeroAgent is an Agentic Development Environment (ADE) from MVPLean: Zero Agent, your AI VP of Engineering, coordinates worker agents running Claude Code, Codex, Gemini and OpenRouter models, each in its own git worktree. Free for Mac, Linux and Windows." />
+	<meta name="twitter:description" content="ZeroAgent is an Agentic Development Environment (ADE) from MVPLean: Zero Agent, your AI VP of Engineering, coordinates worker agents running Claude Code, Codex, Gemini, OpenRouter and your own Vertex AI or Amazon Bedrock access, each in its own git worktree. Free for Mac, Linux and Windows." />
 	<meta name="twitter:image" content="https://zeroagenthq.com/static/images/zeroagent/web/og-zeroagent-v3.jpg" />
 	<meta name="twitter:image:alt" content="Five glowing ZeroAgent worker bots on a dark canvas, surrounded by colored task tags." />
 
@@ -96,6 +96,7 @@
 		      "featureList": [
 		        "Zero Agent, an AI VP of Engineering that turns a request into tickets and dispatches workers",
 		        "Workers on Claude Code, Codex, Gemini and open models through OpenRouter",
+		        "Google Vertex AI and Amazon Bedrock as model sources billed to your own cloud account",
 		        "One git worktree and branch per coding worker, landing as a pull request",
 		        "Model selection that learns from verdicts and ratings on finished work",
 		        "Workbenches, one per stream of work, and a Control tab that sees every workbench",
@@ -170,7 +171,7 @@
 		          "name": "Which models can ZeroAgent use?",
 		          "acceptedAnswer": {
 		            "@type": "Answer",
-		            "text": "Claude, Codex, Gemini and open models through OpenRouter. Enable the models you want in Settings, and the app selects from them per task. The main agent you talk to, Zero Agent, runs on Claude, Codex or Gemini, whichever you choose."
+		            "text": "Claude, Codex, Gemini, open models through OpenRouter, and Gemini and Claude models through your own Google Vertex AI or Amazon Bedrock account. Enable the models you want in Settings, and the app selects from them per task. The main agent you talk to, Zero Agent, runs on Claude, Codex or Gemini, whichever you choose."
 		          }
 		        },
 		        {
@@ -472,7 +473,7 @@
 					<p>The first time you open ZeroAgent it checks which of the three are installed and
 						signed in, and asks you to choose. You can reopen that choice any time in Settings.
 						Whichever one leads, workers can still be any model you have switched on, across
-						Claude, Codex, Gemini and open models through OpenRouter.</p>
+						Claude, Codex, Gemini, open models through OpenRouter, and your own Vertex AI or Amazon Bedrock account.</p>
 				</div>
 
 			</div>
@@ -484,12 +485,16 @@
 					<div class="za-split-copy">
 						<h2>Your subscriptions, your keys</h2>
 						<p>Run Zero Agent on the account you have, then switch on the models you want
-							to use across Claude, Codex, Gemini and open models through OpenRouter. No one
+							to use across Claude, Codex, Gemini, open models through OpenRouter, and your organization's Google Vertex AI or Amazon Bedrock access. No one
 							provider leads: whichever you chose as your main agent, ZeroAgent selects from
 							that pool for each task.
 							It compares quality against published input and output prices per million tokens,
 							even for models on a subscription. A subscription never counts as free usage
 							in that comparison. ZeroAgent adds no markup to your model calls.</p>
+						<p>Vertex AI and Bedrock are metered routes billed to your own cloud account at
+							list price. They are the fallback when a plan's usage window runs out. Newly
+							discovered cloud models start switched off until you turn them on.
+							Added in ZeroAgent 0.26.0.</p>
 					</div>
 					<div class="za-window za-providers">
 						<div class="za-provider za-provider--live">
@@ -518,6 +523,20 @@
 							<div>
 								<h3>Open models, via OpenRouter</h3>
 								<p class="za-small">Your own OpenRouter key. Workers.</p>
+							</div>
+						</div>
+						<div class="za-provider za-provider--live">
+							<span class="za-status-dot"></span>
+							<div>
+								<h3>Google Vertex AI</h3>
+								<p class="za-small">Gemini and Claude models through your own Google Cloud project. Sign in with gcloud, a service account file or a Vertex API key. Claude on Vertex must be enabled in Model Garden.</p>
+							</div>
+						</div>
+						<div class="za-provider za-provider--live">
+							<span class="za-status-dot"></span>
+							<div>
+								<h3>Amazon Bedrock</h3>
+								<p class="za-small">Claude models through your own AWS account. Sign in with an AWS profile, access keys or a Bedrock API key.</p>
 							</div>
 						</div>
 					</div>
@@ -773,7 +792,7 @@
 
 					<details>
 						<summary>Which models can ZeroAgent use?</summary>
-						<div><p>Claude, Codex, Gemini and open models through OpenRouter. Enable the models you want in Settings, and the app selects from them per task. The main agent you talk to, Zero Agent, runs on Claude, Codex or Gemini, whichever you choose.</p></div>
+						<div><p>Claude, Codex, Gemini, open models through OpenRouter, and Gemini and Claude models through your own Google Vertex AI or Amazon Bedrock account. Enable the models you want in Settings, and the app selects from them per task. The main agent you talk to, Zero Agent, runs on Claude, Codex or Gemini, whichever you choose.</p></div>
 					</details>
 
 					<details>
